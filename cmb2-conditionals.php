@@ -101,7 +101,7 @@ if ( ! class_exists( 'CMB2_Conditionals', false ) ) {
 		 */
 		public function admin_footer() {
 			// enqueue on editor
-			$enqueue_script = in_array( $GLOBALS['pagenow'], array( 'post-new.php', 'post.php' ), true );
+			$enqueue_script = in_array( $GLOBALS['pagenow'], array( 'post-new.php', 'post.php', 'admin.php' ), true );
 
 			// if not editor, check if current screen contains cmb2 option page
 			if ( is_admin() && ! $enqueue_script ) {
